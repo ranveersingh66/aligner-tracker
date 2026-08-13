@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #eef1f6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2430;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  box-shadow: 0 10px 30px rgba(20, 25, 40, 0.08);
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 1.5rem;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #4a5164;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d7dbe4;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fafbfc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f6df5;
+  background: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4f6df5;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #3d5ae0;
+}
+
+.error {
+  color: #d0322c;
+  background: #fdeceb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  margin: 0 0 16px;
+}
+
+.confirmation {
+  color: #1a7a41;
+  background: #e9f7ee;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 16px 0 0;
+}
+
+#summary {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #eceff4;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 12px;
+  margin: 0 0 20px;
+}
+
+.summary-grid dt {
+  font-size: 0.8rem;
+  color: #7a8195;
+  font-weight: 600;
+}
+
+.summary-grid dd {
+  margin: 2px 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+#next-set-button {
+  background: #22a860;
+}
+
+#next-set-button:hover {
+  background: #1c8f51;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 24px 20px;
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env
+aligner.db
+aligner.db-shm
+aligner.db-wal
+.DS_Store

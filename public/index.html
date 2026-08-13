@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aligner Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="card">
+    <h1>Aligner Tracker</h1>
+
+    <form id="aligner-form" novalidate>
+      <div class="field">
+        <label for="setNumber">Current Aligner Set</label>
+        <input type="number" id="setNumber" min="1" step="1" required />
+      </div>
+
+      <div class="field">
+        <label for="changedDate">Date Changed</label>
+        <input type="date" id="changedDate" required />
+      </div>
+
+      <div class="field">
+        <label for="intervalDays">Change After (days)</label>
+        <input type="number" id="intervalDays" min="1" step="1" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+      </div>
+
+      <p id="form-error" class="error" hidden></p>
+
+      <button type="submit">Save Aligner</button>
+    </form>
+
+    <p id="save-confirmation" class="confirmation" hidden>Aligner saved successfully!</p>
+
+    <section id="summary" hidden>
+      <h2>Current Status</h2>
+      <dl class="summary-grid">
+        <dt>Current Set</dt>
+        <dd id="summary-set"></dd>
+
+        <dt>Changed On</dt>
+        <dd id="summary-changed"></dd>
+
+        <dt>Next Change</dt>
+        <dd id="summary-next"></dd>
+
+        <dt>Days Remaining</dt>
+        <dd id="summary-remaining"></dd>
+      </dl>
+
+      <button id="next-set-button" type="button">Changed to Next Set</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
